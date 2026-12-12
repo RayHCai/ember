@@ -4,7 +4,7 @@ module ember
 go 1.26.10
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/libp2p/zeroconf/v2 v2.2.0
 	modernc.org/sqlite v1.46.1
 )
